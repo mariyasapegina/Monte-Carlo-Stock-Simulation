@@ -66,15 +66,15 @@ The histogram exhibits a right-skewed distribution, consistent with the lognorma
 
 ### Initial Monte Carlo Simulation
 
-![Initial Simulation](results/initial_simulation.png)
+![Initial Simulation](initial_simulation.png)
 
 ### Geometric Brownian Motion Simulation
 
-![GBM Stock Price Trajectories](results/gbm_paths.png)
+![GBM Stock Price Trajectories](gbm_paths.png)
 
 ### Distribution of Final Stock Prices
 
-![Final Stock Price Distribution](results/final_prices.png)
+![Final Stock Price Distribution](final_prices.png)
 
 
 ## Technologies Used
